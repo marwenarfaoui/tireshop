@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cart — TireShop</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TireShop</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="account.html">Account</a>
+        <a href="cart.html" aria-current="page">Cart</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container cart-page">
+    <section class="cart-heading">
+      <span class="pill">Ready for the road</span>
+      <h2 class="page-title">Your Cart</h2>
+      <p class="section-copy">Review your tires, adjust quantities, and continue to checkout when you are ready.</p>
+    </section>
+    <div class="cart-layout">
+      <section class="cart-list-panel">
+        <div class="cart-panel-heading">
+          <div>
+            <h3>Your items</h3>
+            <p class="muted">Products selected for your order</p>
+          </div>
+          <a class="cart-continue-link" href="catalog.html">Continue shopping</a>
+        </div>
+        <div id="cart" class="cart-items" aria-live="polite"></div>
+      </section>
+      <aside id="cart-summary" class="cart-summary hidden" aria-label="Cart summary"></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container">© TireShop</div></footer>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

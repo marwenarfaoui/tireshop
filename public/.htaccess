@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Send API requests to the PHP router so the app works in Apache/XAMPP.
+RewriteRule ^api/(.*)$ api/index.php [QSA,L]

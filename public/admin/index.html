@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Dashboard — TireShop</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script defer src="js/admin.js?v=4"></script>
+</head>
+<body data-view="dashboard">
+  <header class="admin-header">
+    <div class="brand-block">
+      <span class="brand-mark">TS</span>
+      <div>
+        <strong>TireShop Admin</strong>
+        <div class="muted">MySQL-backed dashboard</div>
+      </div>
+    </div>
+    <nav class="admin-nav">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="orders.html">Orders</a>
+      <a href="../index.html">Site</a>
+    </nav>
+  </header>
+
+  <main class="admin-shell">
+    <section class="hero-panel admin-hero">
+      <div>
+        <span class="pill">Admin overview</span>
+        <h1>Manage products and orders.</h1>
+        <p>Quick MVP for product inventory, order status updates, and a simple revenue snapshot.</p>
+      </div>
+      <div class="admin-stats" id="dashboard-stats"></div>
+    </section>
+
+    <section class="admin-grid">
+      <div class="panel">
+        <div class="panel-head"><h2>Recent products</h2><a href="products.html">Open all</a></div>
+        <div id="dashboard-products" class="stack"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Recent orders</h2><a href="orders.html">Open all</a></div>
+        <div id="dashboard-orders" class="stack"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

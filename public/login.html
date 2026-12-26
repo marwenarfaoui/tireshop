@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login — TireShop</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/auth.js?v=3"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TireShop</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="account.html">Account</a>
+        <a href="admin/index.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container auth-shell">
+    <section class="hero-panel auth-card">
+      <div>
+        <span class="pill">Welcome back</span>
+        <h2 class="page-title">Login or create an account</h2>
+        <p class="section-copy">Sign in to track orders, save addresses, and access the admin panel if you are the admin user.</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="pill active" data-auth-tab="login">Login</button>
+        <button type="button" class="pill" data-auth-tab="register">Create account</button>
+      </div>
+
+      <div class="auth-panels">
+        <form id="login-form" class="panel auth-form">
+          <h3>Login</h3>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="password" name="password" placeholder="Password" required>
+          <button class="btn" type="submit">Sign in</button>
+          <a class="btn btn-secondary" href="login.html?redirect=admin/index.html">Admin login</a>
+        </form>
+
+        <form id="register-form" class="panel auth-form hidden">
+          <h3>Create account</h3>
+          <input type="text" name="name" placeholder="Full name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="text" name="address" placeholder="Address" required>
+          <input type="password" name="password" placeholder="Password" minlength="6" required>
+          <button class="btn btn-secondary" type="submit">Create account</button>
+        </form>
+      </div>
+
+      <div id="auth-message" class="auth-message"></div>
+    </section>
+  </main>
+</body>
+</html>

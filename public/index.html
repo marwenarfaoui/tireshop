@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tire Shop — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TireShop</h1>
+      <nav class="main-nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="account.html">Account</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <span class="pill">Tire fitment • fast delivery • trusted brands</span>
+          <h2>Find the perfect tire for your car</h2>
+          <p>Search by brand, model, or exact tire size. Built for quick browsing, clean comparisons, and an easy checkout flow.</p>
+          <form class="tire-search" id="tire-finder-form">
+            <input type="text" name="q" placeholder="Search by car brand, model, or tire size">
+            <input type="text" name="size" placeholder="Exact tire size e.g. 205/55R16">
+            <select name="season" aria-label="Season">
+              <option value="">Any season</option>
+              <option value="All-Season">All-season</option>
+              <option value="Winter">Winter</option>
+              <option value="Sport">Sport</option>
+            </select>
+            <button type="submit">Find tires</button>
+          </form>
+          <div style="margin-top:10px">
+            <a href="catalog.html" class="btn btn-secondary" style="text-decoration:none;display:inline-flex;align-items:center">Open full catalog</a>
+          </div>
+          <div class="feature-strip">
+            <span class="pill">Warranty included</span>
+            <span class="pill">Season filter</span>
+            <span class="pill">Rim check</span>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <img src="assets/hero-banner.png" alt="Tire shop promotional design" style="width:100%;height:auto;border-radius:22px">
+          <div class="hero-metrics">
+            <div class="metric"><strong>2k+</strong><span>tire options</span></div>
+            <div class="metric"><strong>48h</strong><span>delivery</span></div>
+            <div class="metric"><strong>4.8</strong><span>rating</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h3 class="page-title">Featured Tires</h3>
+      <p class="section-copy">Starter products based on the design direction. The real catalog will populate from the MySQL backend.</p>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/product-card.png" alt="Featured tire">
+          <h4>All-Season Pro</h4>
+          <div class="muted">205/55R16</div>
+          <div><strong>$89.99</strong></div>
+        </div>
+        <div class="card">
+          <img src="assets/product-card@2x.png" alt="Featured tire">
+          <h4>Winter Grip</h4>
+          <div class="muted">205/55R16</div>
+          <div><strong>$99.50</strong></div>
+        </div>
+        <div class="card">
+          <img src="assets/hero-banner-alt.png" alt="Featured tire">
+          <h4>SportX</h4>
+          <div class="muted">225/45R17</div>
+          <div><strong>$129.00</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© TireShop</div>
+  </footer>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

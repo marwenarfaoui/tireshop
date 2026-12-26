@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Catalog — TireShop</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TireShop</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html" aria-current="page">Catalog</a>
+        <a href="account.html">Account</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="page-title">Catalog</h2>
+    <p class="section-copy">Browse the live MySQL-backed tire list. Use the search panel to narrow by name, brand, or size.</p>
+    <div class="catalog-shell">
+      <aside class="sidebar">
+        <h3>Filters</h3>
+        <div class="feature-strip" style="margin-top:0">
+          <button class="pill active" data-season="">All</button>
+          <button class="pill" data-season="All-Season">All-Season</button>
+          <button class="pill" data-season="Winter">Winter</button>
+          <button class="pill" data-season="Sport">Sport</button>
+        </div>
+        <label for="q">Search</label>
+        <input id="q" placeholder="Name, model, or keyword">
+        <label for="brand">Brand</label>
+        <input id="brand" placeholder="Brand (optional)">
+        <label for="size">Size</label>
+        <input id="size" placeholder="205/55R16">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="stock">Stock</option>
+        </select>
+        <button id="search" class="btn" style="width:100%;margin-top:6px">Search</button>
+      </aside>
+      <section>
+        <div id="catalog" class="grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container">© TireShop</div></footer>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

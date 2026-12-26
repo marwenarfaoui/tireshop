@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout — TireShop</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">TireShop</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="account.html">Account</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container checkout-page">
+    <section class="checkout-heading">
+      <span class="pill">Secure checkout</span>
+      <h2 class="page-title">Checkout</h2>
+      <p class="section-copy">Enter your shipping and payment details to place your order.</p>
+    </section>
+    <div class="checkout-layout">
+      <section class="checkout-form-panel">
+        <div class="checkout-panel-heading">
+          <h3>Shipping and payment</h3>
+          <span class="muted">Your details</span>
+        </div>
+        <form id="checkout-form" class="checkout-form">
+          <div class="checkout-field">
+            <label for="checkout-name">Full name</label>
+            <input id="checkout-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="checkout-field">
+            <label for="checkout-email">Email address</label>
+            <input id="checkout-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="checkout-field checkout-field-full">
+            <label for="checkout-address">Shipping address</label>
+            <textarea id="checkout-address" name="address" autocomplete="street-address" required></textarea>
+          </div>
+          <div class="checkout-field checkout-field-full">
+            <label for="checkout-payment">Payment method</label>
+            <select id="checkout-payment" name="payment">
+              <option value="card">Card</option>
+              <option value="paypal">PayPal</option>
+              <option value="cod">Cash on Delivery</option>
+            </select>
+          </div>
+          <div class="checkout-submit checkout-field-full">
+            <button class="btn" type="submit">Place order</button>
+          </div>
+        </form>
+        <div id="checkout-result" class="checkout-result" role="status" aria-live="polite"></div>
+      </section>
+      <aside id="checkout-summary" class="checkout-summary" aria-label="Order summary"></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container">© TireShop</div></footer>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

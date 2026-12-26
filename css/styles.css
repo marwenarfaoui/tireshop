@@ -1,0 +1,18 @@
+:root{
+  --brand:#1f2937;
+  --accent:#ff6b00;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:var(--brand)}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.brand{display:inline-block;margin:0;padding:20px 0;font-size:1.4rem}
+.main-nav a{margin-left:16px;color:var(--muted);text-decoration:none}
+.hero{background:#f6f8fa;padding:40px 0;text-align:center}
+.tire-search{margin-top:16px}
+.tire-search input{padding:12px 16px;width:60%;max-width:480px;border:1px solid #ddd;border-radius:4px}
+.tire-search button{padding:12px 18px;margin-left:8px;border:none;background:var(--accent);color:#fff;border-radius:4px}
+.featured .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:12px}
+.card{background:#fff;padding:16px;border:1px solid #eee;border-radius:6px;text-align:center}
+.site-footer{background:#fff;border-top:1px solid #eee;padding:16px;margin-top:40px;text-align:center}
